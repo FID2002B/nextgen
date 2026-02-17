@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>My Site</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>This is a simple, universal HTML site. It works in any browser and on any device. Add your own content and deploy it anywhere—GitHub Pages, Netlify, or any static host.</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Edit <code>index.html</code> and <code>styles.css</code> to make this site yours. The layout is responsive and uses standard HTML5 and CSS.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Replace this with your contact info or a simple form.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> My Site</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
