@@ -97,6 +97,33 @@ window.addEventListener('scroll', () => {
   }
 });
 
+// Expandable project cards
+document.querySelectorAll('.project-card.expandable').forEach(card => {
+  card.addEventListener('click', function(e) {
+    // Don't expand if clicking on links
+    if (e.target.closest('.project-link')) {
+      return;
+    }
+    
+    const isExpanded = this.getAttribute('data-expanded') === 'true';
+    this.setAttribute('data-expanded', !isExpanded);
+    
+    // Smooth scroll to card if expanding
+    if (!isExpanded) {
+      setTimeout(() => {
+        this.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }, 100);
+    }
+  });
+  
+  // Prevent card expansion when clicking on links
+  card.querySelectorAll('.project-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.stopPropagation();
+    });
+  });
+});
+
 // Add hover effect to project cards
 document.querySelectorAll('.project-card').forEach(card => {
   card.addEventListener('mouseenter', function() {
@@ -109,8 +136,8 @@ window.addEventListener('load', () => {
   document.body.classList.add('loaded');
 });
 
-// Smooth reveal animation for project cards
-const projectCards = document.querySelectorAll('.project-card');
+// Smooth reveal animation for project cards and about topics
+const projectCards = document.querySelectorAll('.project-card, .about-topic');
 const cardObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry, index) => {
     if (entry.isIntersecting) {
