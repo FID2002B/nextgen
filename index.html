@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio showcasing web development projects">
-  <title>Portfolio</title>
+  <meta name="description" content="Next Generation Technology — Portfolio: AI, supercomputing, cybersecurity, and quantum computing. Built with passion and attention to detail.">
+  <title>NextGen — Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="NextGen — Portfolio">
+  <meta property="og:description" content="Next Generation Technology: AI, supercomputing, cybersecurity, and quantum computing. Built with passion and attention to detail.">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +17,7 @@
 <body>
   <header>
     <div class="header-container">
-      <h1 class="logo">Portfolio</h1>
+      <h1 class="logo">NEXTGEN</h1>
       <nav>
         <a href="#home" class="nav-link">Home</a>
         <a href="#projects" class="nav-link">Projects</a>
@@ -32,97 +36,249 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
       <div class="hero-content">
+        <p class="hero-label">Portfolio</p>
         <h2 class="hero-title">
-          <span class="gradient-text">Web Developer</span> & Creative Builder
+          <span class="hero-title-line">Next Generation Technology</span>
+          <span class="hero-title-line hero-title-accent">The future of the world</span>
         </h2>
-        <p class="hero-subtitle">
-          Building modern, responsive websites and web applications. 
-          Passionate about clean code, great design, and user experience.
-        </p>
         <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          <a href="#projects" class="btn btn-hero">View Projects</a>
+          <a href="#contact" class="btn btn-hero">Get In Touch</a>
         </div>
-      </div>
-      <div class="scroll-indicator">
-        <div class="mouse"></div>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
+    <!-- Projects Section - Full-screen tabs -->
+    <section id="projects" class="projects projects-fullscreen">
       <div class="section-header">
         <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">A collection of my recent work and experiments</p>
+        <p class="section-subtitle">Deep dives into the technologies shaping the next decade</p>
       </div>
-      
-      <div class="projects-grid">
-        <!-- Portfolio Website Project - Expandable -->
-        <div class="project-card expandable" data-expanded="false">
-          <div class="project-preview">
-            <div class="project-image">
-              <div class="project-placeholder">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                  <line x1="9" y1="3" x2="9" y2="21"></line>
-                  <line x1="3" y1="9" x2="21" y2="9"></line>
-                </svg>
-              </div>
-            </div>
-            <div class="project-content">
-              <h3 class="project-title">Portfolio Website</h3>
-              <p class="project-preview-text">
-                A modern portfolio website built collaboratively with AI assistance, showcasing progressive learning of web technologies...
+
+      <nav class="project-tabs" aria-label="Project tabs">
+        <button type="button" class="project-tab active" data-tab="0" aria-selected="true">Artificial Intelligence</button>
+        <button type="button" class="project-tab" data-tab="1" aria-selected="false">Supercomputers</button>
+        <button type="button" class="project-tab" data-tab="2" aria-selected="false">Cybersecurity</button>
+        <button type="button" class="project-tab" data-tab="3" aria-selected="false">Quantum Computing</button>
+        <button type="button" class="project-nav project-prev" aria-label="Previous project">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button type="button" class="project-nav project-next" aria-label="Next project">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </nav>
+
+      <div class="project-pages">
+        <!-- Page 3: Quantum Computing (moved to end below) -->
+        <div class="project-page project-page-quantum" data-page="3">
+          <div class="project-page-hero">
+            <img src="https://images.pexels.com/photos/163100/circuit-circuit-board-resistor-computer-163100.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Circuit board and quantum technology">
+            <div class="project-page-hero-overlay"></div>
+            <h2 class="project-page-title">Quantum Computing</h2>
+            <p class="project-page-meta">Role: Research &amp; writing · Tools: Qiskit, Cirq, post-quantum crypto</p>
+          </div>
+          <div class="project-page-body">
+            <div class="project-page-inner">
+              <h3>Core concepts and real algorithms</h3>
+              <p>
+                I focus on understanding the core concepts: how quantum gates (Hadamard, CNOT, Toffoli) manipulate qubits; how algorithms like Shor’s (factoring) and Grover’s (search) exploit quantum parallelism; and how NISQ (Noisy Intermediate-Scale Quantum) devices today face decoherence and error rates that limit circuit depth. Post-quantum cryptography is critical—once large, stable quantum machines exist, current public-key systems (RSA, ECC) become vulnerable, so new standards (lattice-based, hash-based) are being standardized now.
               </p>
+              <p class="project-description">
+                I’m interested in translating these ideas into clear explanations and visualizations, and in how quantum-ready software and APIs (e.g., Qiskit, Cirq) will integrate with classical workflows. The boundary between classical and quantum—hybrid algorithms, error mitigation, and quantum-inspired classical methods—is where much of the near-term progress will happen.
+              </p>
+              <h3>Quantum gates and algorithms</h3>
+              <p>Quantum gates (Hadamard, CNOT, Toffoli, and others) manipulate qubits to build circuits. <strong>Shor's algorithm</strong> can factor large integers in polynomial time, threatening current public-key cryptography (RSA, ECC). <strong>Grover's algorithm</strong> gives a quadratic speedup for unstructured search. These algorithms exploit superposition and entanglement to achieve speedups that would be impossible on classical hardware—but they require many stable, well-connected qubits and very low error rates to run at scale.</p>
+              <h3>NISQ and the road to fault tolerance</h3>
+              <p>Today's machines are <strong>NISQ</strong> (Noisy Intermediate-Scale Quantum): dozens to hundreds of qubits with limited coherence and significant error rates. Useful work is still possible—optimization, simulation, and research—but circuit depth is limited. The long-term goal is <strong>fault-tolerant quantum computing</strong>, using error correction (e.g., surface codes) to build logical qubits from many physical qubits. That will require orders of magnitude more qubits and better control, and is a major focus of industry and national labs.</p>
+              <h3>Post-quantum cryptography and software</h3>
+              <p>Once large, stable quantum computers exist, current public-key systems become vulnerable. <strong>Post-quantum cryptography (PQC)</strong> designs algorithms that are believed to be secure even against quantum attackers; NIST has standardized several PQC schemes (lattice-based, hash-based, and others). Migrating to PQC is a priority for governments and enterprises. Frameworks like <strong>Qiskit</strong> (IBM) and <strong>Cirq</strong> (Google) let researchers and developers write quantum circuits and run them on simulators or real hardware; hybrid algorithms and error mitigation are where much of the near-term progress happens.</p>
               <div class="project-tech">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Responsive Design</span>
-                <span class="tech-tag">Git & GitHub</span>
-                <span class="tech-tag">Netlify</span>
+                <span class="tech-tag">Qubits</span>
+                <span class="tech-tag">Superposition</span>
+                <span class="tech-tag">Entanglement</span>
+                <span class="tech-tag">NISQ</span>
+                <span class="tech-tag">Post-Quantum Crypto</span>
+                <span class="tech-tag">Qiskit / Cirq</span>
               </div>
-              <div class="expand-indicator">
-                <span class="expand-text">Click to view details</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
+              <div class="project-links">
+                <a href="https://qiskit.org" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  Qiskit
+                </a>
+                <a href="https://quantum.country" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  Quantum Country
+                </a>
+                <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  NIST PQC
+                </a>
               </div>
             </div>
           </div>
-          <div class="project-details">
-            <div class="project-full-content">
-              <h3 class="project-title">Portfolio Website</h3>
+        </div>
+
+        <!-- Page 0: Artificial Intelligence -->
+        <div class="project-page active" data-page="0">
+          <div class="project-page-hero">
+            <img src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Artificial intelligence and neural networks">
+            <div class="project-page-hero-overlay"></div>
+            <h2 class="project-page-title">Artificial Intelligence</h2>
+            <p class="project-page-meta">Role: Research &amp; writing · Tools: Python, prompt engineering, LLMs</p>
+          </div>
+          <div class="project-page-body">
+            <div class="project-page-inner">
+              <h3>From machine learning to deep learning</h3>
+              <p><strong>Machine learning (ML)</strong> enables systems to learn from data rather than follow only hand-coded rules. Traditional ML includes supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), and reinforcement learning. <strong>Deep learning</strong> uses neural networks with many layers to learn hierarchical representations: convolutional networks (CNNs) excel at vision, recurrent networks (RNNs) at sequences, and <strong>transformers</strong> at modeling long-range dependencies with attention mechanisms. The transformer architecture underpins most of today's large language models (LLMs).</p>
+
+              <h3>Large language models and multimodal AI</h3>
+              <p><strong>Large language models</strong> (e.g., GPT-4, Claude, Llama) are trained on vast text (and sometimes multimodal) data to predict next tokens and perform tasks via prompting. They exhibit emergent abilities—reasoning, coding, summarization—that scale with model size and data. <strong>Multimodal</strong> models combine text, images, and sometimes audio or video. Key considerations include context length, fine-tuning vs. prompting, retrieval-augmented generation (RAG), and the tradeoffs between open-weight vs. proprietary APIs.</p>
+
+              <h3>Training, inference, and cost</h3>
+              <p>Training LLMs requires enormous compute (GPUs/TPUs), data, and engineering; it is capital-intensive and dominated by a handful of organizations. <strong>Inference</strong> (running the model for users) also demands significant compute and memory. This has implications for cost, latency, energy use, and who can afford to train or serve state-of-the-art models. Smaller, efficient models and techniques like distillation and quantization help democratize access and reduce environmental impact.</p>
+
+              <h3>Capabilities, limits, and safety</h3>
+              <p>LLMs can <strong>hallucinate</strong> (generate plausible but false information), reflect <strong>bias</strong> from training data, and lack true reasoning or grounding. Responsible deployment involves transparency (when users interact with AI), verification of outputs, guardrails, and alignment research so systems behave as intended. Organizations like OpenAI, Anthropic, Google DeepMind, and Meta publish research and safety reports; standards and regulations (e.g., EU AI Act) are evolving. Using AI in development, writing, and design requires knowing when to trust the model and when to validate or correct.</p>
+
+              <h3>AI-assisted development and the future</h3>
+              <p>AI-assisted coding (e.g., GitHub Copilot, Cursor) and design tools are changing how software is built. Effective use depends on prompt design, context management, and human oversight. I follow developments in model architectures, alignment, and responsible use so I can build and recommend systems that are both powerful and trustworthy—and that make AI feel intuitive and helpful rather than opaque.</p>
+
+              <p class="project-description" style="display:none;">AI sits at the center of how I think about the future of software. I’m interested in the full stack: traditional machine learning (classification, regression, clustering), deep learning (CNNs, RNNs, transformers), and the current wave of large language models (LLMs) and multimodal systems. These tools don’t just automate tasks—they change how we reason, prototype, and communicate. Understanding their capabilities, limits, and failure modes is essential for building products that are both powerful and trustworthy.
+              </p>
               <p class="project-description">
-                This portfolio website was built collaboratively over the past week using AI assistance. 
-                Starting with basic HTML and CSS, I progressively added JavaScript for interactivity, 
-                implemented responsive design principles, and integrated modern web technologies. 
-                Each step involved learning new concepts and techniques, from semantic HTML structure 
-                to CSS animations and JavaScript event handling. The project showcases my journey 
-                in web development, combining clean code with an attractive, modern design.
+                I use AI-assisted workflows daily for coding, writing, and design. That means knowing when to rely on the model, when to verify or edit output, and how to prompt and structure context so that the AI stays on task. I care about transparency: users should know when they’re interacting with an AI, what it can and can’t do, and how to correct or override it. Designing interfaces that make AI feel intuitive and helpful—rather than opaque or confusing—is a core design challenge.
+              </p>
+              <p class="project-description">
+                I follow developments in model architectures, training data, alignment, and safety. Responsible use includes considering bias, hallucination, and environmental cost, and choosing the right tool for the job (e.g., local vs. cloud, open vs. proprietary). I’m also interested in how AI will reshape education, creativity, and decision-making, and in staying current so I can build and recommend systems that are both cutting-edge and ethically sound.
               </p>
               <div class="project-tech">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Responsive Design</span>
-                <span class="tech-tag">Git & GitHub</span>
-                <span class="tech-tag">Netlify</span>
+                <span class="tech-tag">Machine Learning</span>
+                <span class="tech-tag">LLMs</span>
+                <span class="tech-tag">AI-Assisted Dev</span>
+                <span class="tech-tag">Prompting</span>
+                <span class="tech-tag">Responsible AI</span>
               </div>
               <div class="project-links">
-                <a href="https://dashing-froyo-d12815.netlify.app/" class="project-link" target="_blank" rel="noopener noreferrer">
+                <a href="https://www.promptingguide.ai" class="project-link" target="_blank" rel="noopener noreferrer">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                     <polyline points="15 3 21 3 21 9"></polyline>
                     <line x1="10" y1="14" x2="21" y2="3"></line>
                   </svg>
-                  Live Demo
+                  Prompt Engineering Guide
                 </a>
-                <a href="https://github.com/bamyers118-svg/nextgen" class="project-link" target="_blank" rel="noopener noreferrer">
+                <a href="https://huggingface.co" class="project-link" target="_blank" rel="noopener noreferrer">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                   </svg>
-                  GitHub
+                  Hugging Face
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Page 1: Supercomputers -->
+        <div class="project-page" data-page="1">
+          <div class="project-page-hero">
+            <img src="https://images.pexels.com/photos/1181677/pexels-photo-1181677.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Server room and high-performance computing">
+            <div class="project-page-hero-overlay"></div>
+            <h2 class="project-page-title">Supercomputers</h2>
+            <p class="project-page-meta">Role: Research &amp; writing · Tools: Top500, MPI, HPC concepts</p>
+          </div>
+          <div class="project-page-body">
+            <div class="project-page-inner">
+              <h3>What defines a supercomputer</h3>
+              <p><strong>Supercomputers</strong> are large-scale systems built to deliver extreme computational throughput—often measured in floating-point operations per second (FLOPS)—for problems that cannot be solved on a single machine or small cluster. They combine massive parallelism (thousands to millions of cores), high-bandwidth low-latency interconnects, and sophisticated memory hierarchies. Many of today's top systems also rely on <strong>accelerators</strong> (GPUs, such as NVIDIA A100/H100, or AMD MI series) to achieve peak performance. The <strong>Top500</strong> list ranks the world's most powerful systems by LINPACK benchmark performance; the frontier has moved into the <strong>exascale</strong> era (over 10¹⁸ FLOPS).</p>
+
+              <h3>Architecture: nodes, networks, and storage</h3>
+              <p>Supercomputers are typically clusters of <strong>nodes</strong>, each with CPUs, memory, and often GPUs. Nodes communicate over specialized interconnects (e.g., NVIDIA NVLink/NVSwitch, InfiniBand, Slingshot) that minimize latency and maximize bandwidth. I/O and storage become critical at scale: parallel file systems (e.g., Lustre, GPFS) and burst buffers are used to feed data to millions of cores. Understanding how nodes are organized, how data moves, and where bottlenecks appear is essential for both system design and application tuning.</p>
+
+              <h3>Programming models: MPI and OpenMP</h3>
+              <p><strong>MPI</strong> (Message Passing Interface) is the dominant model for distributed-memory parallelism across nodes; applications exchange messages to coordinate work. <strong>OpenMP</strong> is used for shared-memory parallelism within a node (multi-threading). Many codes use <strong>hybrid MPI+OpenMP</strong>. GPU programming is done via CUDA, HIP, or OpenACC/OpenMP offload. Programming for supercomputers requires attention to locality, load balancing, communication patterns, and fault tolerance—concepts that also apply to cloud and distributed systems at different scales.</p>
+
+              <h3>Use cases: science and industry</h3>
+              <p>Supercomputers power <strong>climate and weather modeling</strong> (e.g., NOAA, ECMWF), <strong>molecular dynamics and drug discovery</strong>, <strong>nuclear and fusion simulation</strong>, <strong>astrophysics and cosmology</strong>, and national-lab workloads in energy and security. Exascale systems in the U.S. include <strong>Frontier</strong> (Oak Ridge) and <strong>Aurora</strong> (Argonne). The software stack—compilers, math libraries (BLAS, LAPACK, FFTW), schedulers (Slurm, PBS), and domain frameworks—is as important as the hardware. The intersection of HPC and AI (e.g., training large models on supercomputers, AI for simulation) is a major area of growth.</p>
+
+              <h3>Why it matters for software and security</h3>
+              <p>Understanding supercomputing helps reason about performance at scale, when a problem might need HPC, and how parallelism and scalability appear in web backends and data pipelines. For someone focused on cybersecurity, the integrity and security of HPC facilities, code, and data—and the role of supercomputers in cryptanalysis and defense—add another layer of relevance to this domain.</p>
+
+              <p class="project-description" style="display:none;">
+                Supercomputers are large-scale systems built to solve problems that demand enormous computational throughput: climate and weather modeling, molecular dynamics, fluid dynamics, nuclear simulation, and large-scale optimization. They achieve this through massive parallelism—thousands or millions of cores working together—and specialized interconnects, memory hierarchies, and often accelerators (GPUs, FPGAs) to keep those cores fed with data. Understanding how these systems are designed and programmed helps me appreciate the limits of single-machine computing and the role of distributed and high-performance code in science and industry.
+              </p>
+              <p class="project-description">
+                I’m interested in the architecture: how nodes are organized, how message-passing (e.g., MPI) and shared-memory (OpenMP) models coordinate work, and how I/O and storage become bottlenecks at scale. Programming for supercomputers means thinking about locality, load balancing, and fault tolerance—concepts that also matter in cloud and distributed systems. The same ideas (parallelism, scalability, latency) show up in web backends and data pipelines, just at different scales. Following Top500 and architectural trends (ARM in HPC, exascale systems, quantum–classical hybrid) keeps the picture current.
+              </p>
+              <p class="project-description">
+                Use cases that fascinate me include real-time weather prediction, drug discovery and protein folding, astrophysics and cosmology simulations, and national-lab workloads for energy and security. Supercomputers are where “big science” meets “big compute,” and the software stack—compilers, libraries, schedulers, and domain-specific frameworks—is as important as the hardware. I like connecting these themes to my own work: when a problem might need HPC, how to reason about performance, and how supercomputing and AI (e.g., ML on HPC clusters, AI for simulation) are converging.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HPC</span>
+                <span class="tech-tag">Parallel Computing</span>
+                <span class="tech-tag">MPI / OpenMP</span>
+                <span class="tech-tag">Simulation</span>
+                <span class="tech-tag">Top500</span>
+              </div>
+              <div class="project-links">
+                <a href="https://www.top500.org" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  Top500
+                </a>
+                <a href="https://www.olcf.ornl.gov" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  OLCF (Oak Ridge)
+                </a>
+                <a href="https://www.alcf.anl.gov" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  ALCF (Argonne)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Page 2: Cybersecurity -->
+        <div class="project-page" data-page="2">
+          <div class="project-page-hero">
+            <img src="https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Cybersecurity and digital protection">
+            <div class="project-page-hero-overlay"></div>
+            <h2 class="project-page-title">Cybersecurity</h2>
+            <p class="project-page-meta">Role: Research &amp; writing · Tools: OWASP, NIST, secure development</p>
+          </div>
+          <div class="project-page-body">
+            <div class="project-page-inner">
+              <h3>Why cybersecurity is in high demand</h3>
+              <p>Every organization—governments, hospitals, banks, schools, and startups—depends on digital systems and data. <strong>Cyber threats</strong> are growing in scale and sophistication: ransomware, phishing, supply-chain attacks, and nation-state campaigns target critical infrastructure and personal information. The cost of breaches continues to rise, and the shortage of skilled security professionals makes cybersecurity one of the most in-demand fields in tech.</p>
+
+              <h3>What cybersecurity professionals do</h3>
+              <p>Cybersecurity spans <strong>defensive</strong> work (secure design, hardening systems, monitoring and incident response) and <strong>offensive</strong> understanding (ethical hacking, penetration testing, red-team exercises) so defenses can be tested and improved. Key areas include application security (secure coding, OWASP), network security, identity and access management (IAM), cloud security, and compliance (e.g., SOC 2, GDPR). Building secure software from the start—rather than bolting security on later—is increasingly expected in modern development.</p>
+
+              <h3>High need, lasting impact</h3>
+              <p>As more of life and business moves online, the need for people who can protect systems, respond to incidents, and design for trust will only increase. I'm graduating with a degree in cybersecurity and aim to apply that foundation to building secure, user-friendly applications and to staying ahead of evolving threats—so that the next generation of technology is not only powerful but also safe and resilient.</p>
+
+              <div class="project-tech">
+                <span class="tech-tag">Secure Development</span>
+                <span class="tech-tag">Incident Response</span>
+                <span class="tech-tag">IAM</span>
+                <span class="tech-tag">Cloud Security</span>
+                <span class="tech-tag">OWASP</span>
+              </div>
+              <div class="project-links">
+                <a href="https://owasp.org" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  OWASP
+                </a>
+                <a href="https://www.cisa.gov" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  CISA
+                </a>
+                <a href="https://www.nist.gov/cyberframework" class="project-link" target="_blank" rel="noopener noreferrer">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  NIST Cybersecurity Framework
                 </a>
               </div>
             </div>
@@ -152,86 +308,17 @@
           </p>
         </div>
 
-        <div class="about-grid">
-          <article class="about-topic">
-            <div class="about-media">
-              <img src="https://images.pexels.com/photos/8437004/pexels-photo-8437004.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Abstract visualization representing quantum computing">
-            </div>
-            <div class="about-body">
-              <h3>Quantum Computing</h3>
-              <p>
-                I'm fascinated by how quantum mechanics can be used to solve problems that are intractable 
-                for classical computers. I focus on understanding the core concepts—qubits, superposition, 
-                entanglement, and quantum gates—and how they translate into real algorithms.
-              </p>
-              <ul>
-                <li>Exploring how problems like optimization and cryptography change in a post-quantum world.</li>
-                <li>Following the evolution of NISQ (Noisy Intermediate-Scale Quantum) devices and their limits.</li>
-                <li>Translating complex quantum concepts into visuals and explanations that make sense to newcomers.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="about-topic">
-            <div class="about-media">
-              <img src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Artificial intelligence and neural network illustration">
-            </div>
-            <div class="about-body">
-              <h3>Artificial Intelligence</h3>
-              <p>
-                AI is at the center of how I think about the future of software. I'm interested in everything from 
-                classic machine learning to modern large language models and how they can augment human creativity.
-              </p>
-              <ul>
-                <li>Experimenting with AI-assisted workflows for coding, design, and content creation.</li>
-                <li>Staying current on model capabilities, limitations, and responsible usage.</li>
-                <li>Designing interfaces that make AI feel intuitive, transparent, and helpful instead of confusing.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="about-topic">
-            <div class="about-media">
-              <img src="https://images.pexels.com/photos/5380642/pexels-photo-5380642.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cybersecurity concept with lock and circuit board">
-            </div>
-            <div class="about-body">
-              <h3>Cybersecurity</h3>
-              <p>
-                Great experiences are only great if they're also safe. I care about how applications protect data, 
-                handle authentication, and defend against common attacks without making the user experience painful.
-              </p>
-              <ul>
-                <li>Thinking about security from the start instead of as an afterthought.</li>
-                <li>Understanding practical web threats like XSS, CSRF, and insecure storage.</li>
-                <li>Balancing security best practices with performance and usability in real projects.</li>
-              </ul>
-            </div>
-          </article>
+        <div class="about-highlights">
+          <p>
+            I'm graduating with a degree in <strong>cybersecurity</strong> this summer—a field that ties directly 
+            into building secure, trustworthy systems and staying ahead of evolving threats.
+          </p>
+          <p>
+            Beyond tech, I have a true passion for the <strong>gym and fitness</strong>. Training consistently 
+            keeps me focused, disciplined, and energized—the same mindset I bring to learning and building.
+          </p>
         </div>
-        
-        <div class="skills">
-          <h3>Technologies & Skills</h3>
-          <div class="skills-grid">
-            <div class="skill-item">
-              <span class="skill-name">HTML5</span>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">CSS3</span>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">JavaScript</span>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Git & GitHub</span>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Netlify</span>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Responsive Design</span>
-            </div>
-          </div>
-        </div>
+
       </div>
     </section>
 
@@ -239,39 +326,49 @@
     <section id="contact" class="contact">
       <div class="section-header">
         <h2 class="section-title">Get In Touch</h2>
-        <p class="section-subtitle">Let's connect and build something amazing together</p>
       </div>
       
       <div class="contact-content">
         <div class="contact-info">
-          <div class="contact-item">
+          <a href="mailto:107781122071b@gmail.com?subject=Message%20from%20portfolio" class="contact-item contact-link" aria-label="Send email to 107781122071b@gmail.com">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
               <polyline points="22,6 12,13 2,6"></polyline>
             </svg>
             <div>
               <h4>Email</h4>
-              <a href="mailto:107781122071b@gmail.com" class="contact-email">107781122071b@gmail.com</a>
+              <span class="contact-email">107781122071b@gmail.com</span>
+              <span class="contact-hint">Tap to open your email app and send a message</span>
             </div>
-          </div>
+          </a>
           
-          <div class="contact-item">
+          <a href="https://github.com/FID2002B" class="contact-item contact-link" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile FID2002B">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
             </svg>
             <div>
               <h4>GitHub</h4>
-              <a href="https://github.com/bamyers118-svg" target="_blank" rel="noopener noreferrer">@bamyers118-svg</a>
+              <span class="contact-email">@FID2002B</span>
+              <span class="contact-hint">Tap to open profile — message via Issues or follow</span>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
+    <div class="footer-links">
+      <a href="#home" class="back-to-top-link">Back to top</a>
+      <a href="mailto:107781122071b@gmail.com">Email</a>
+      <a href="https://github.com/FID2002B" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
     <p>&copy; <span id="year"></span> Built with passion and attention to detail.</p>
   </footer>
+
+  <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </a>
 
   <script src="script.js"></script>
 </body>
